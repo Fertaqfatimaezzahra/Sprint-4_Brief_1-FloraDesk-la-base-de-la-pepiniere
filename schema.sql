@@ -36,7 +36,7 @@ CREATE TABLE plante (
 CREATE TABLE commande (
     id INT AUTO_INCREMENT PRIMARY KEY  , 
     date_commande DATE NOT NULL , 
-    status_commande ENUM('en_attente' , 'livree' , 'annulee') not null DEFAULT 'en_attente' ,
+    status_commande ENUM('en_attente' , 'livree' , 'annulee')  DEFAULT 'en_attente' ,
     client_id INT NOT NULL ,
     CONSTRAINT fk_client FOREIGN KEY  (client_id) REFERENCES  client(id) 
 ) ;
